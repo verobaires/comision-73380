@@ -1,0 +1,4 @@
+
+color tipografia :  #905D23
+color header/footer : #F5F5F5
+color iconos: #DFB88B

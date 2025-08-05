@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mi</title>
+
+    <script src="https://kit.fontawesome.com/29c3be7601.js" crossorigin="anonymous"></script>
+
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+  <header class="bg-light">
+        <nav class="navbar navbar-expand-lg ">
+            <div class="container-fluid">
+                <!-- Logo -->
+                <a class="logo navbar-brand" href="../index.html">
+                    <img src="../assets/img/logo_medium.webp" alt="logo Marianela Muller">
+                </a>
+
+                <!-- Boton hamburguesa -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu offcanvas -->
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                    aria-labelledby="offcanvasNavbarLabel">
+
+                    <div class="offcanvas-header ">
+                        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">MENU</h5>
+                        <button type="button" 
+                        class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+
+                    <div class="offcanvas-body encabezado-offcanvas">
+                        <ul class="navbar-nav flex-grow-1 pe-3 menu-offcanvas">
+                            <li class="nav-item">
+                                <a class="nav-link" href="../index.html">INICIO</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./sobreMi.html">SOBRE MI</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link "  
+                                    href="./portfolio.html">PORTFOLIO</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active subrayado" aria-current="page" href="./cursos.html">CURSOS</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./contacto.html">CONTACTO</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h1 class="marianela">Sobre <span>Mi</span> </h1>
+
+        <section class="sobreMi">
+            <div class="intro">
+                <div class="introText interlineado">
+                    <h2>Soy Marianela, arquitecta, ilustradora y trabajadora cultural entrerriana</h2>
+                    <p>Dedicada desde mis inicios a integrar diferentes lenguajes y disciplinas para aplicarlo en
+                        trabajos
+                        creativos con un enfoque proyectual.
+                        Vivo en Argentina, me gradué como arquitecta en Santa Fe en la UNL, estudié becada en Curitiba,
+                        Brasil y luego residí en Buenos Aires, me formé en Bellas Artes en la ESEA Manuel Belgrano y en
+                        escenografía en el CC San Martín. Un poco de cada uno de esos lugares, habita en mí y se refleja
+                        en
+                        mi producción. Dibujar es mi manera de pensar y transmitir lo que siento. La naturaleza, la
+                        imaginación, lo femenino y los espacios son algunas de las temáticas que desarrollo e
+                        ilustraciones.
+                        </p>
+                </div>
+                <img class="autoretrato"  src="../assets/img/marianella_muller.webp"
+                    alt="autoretrato de Marianela Muller mirando al frente con un gato">
+            </div>
+            
+            <div class="intro">
+                   <img class="beca"  src="../assets/img/beca-sobreMi.webp"
+                    alt="portada con titulo beca de Creacion fondo de manos sobre mesa">
+                <div class="introText relative interlineado">
+                    <h2 class="tituloBeca">Cooperativa de trabajo La Cultural </h2>
+                    <p>Creo en las construcciones colaborativas, donde todos nos ayudamos y crecemos con la mirada del
+                        otro. En ese camino, soy una de las fundadoras de la Cooperativa de trabajo La Cultural que
+                        nuclea a
+                        artistas de diferentes áreas. En 2022, fui ganadora de la Beca de Creación del Fondo Nacional de
+                        las
+                        Artes con el proyecto "Criaturas Mágicas, personajes e historias para armar".</p>
+
+                        <img class="absolute" src="../assets/img/logo_fondoNacArtes.png" alt="logo fondo nacional de artes">
+             
+            </div>
+        </section>
+
+    </main>
+      <footer>
+        <div class="footerRedes">
+            <a href="https://www.facebook.com/marianelaa.muller/" target="_blank"><i
+                    class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/marianelaa.muller/" target="_blank"><i
+                    class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/c/MarianelaMullerIlustraci%C3%B3n" target="_blank"><i
+                    class="fa-brands fa-youtube"></i></a>
+            <a href="https://api.whatsapp.com/send?phone=5491134746042" target=""> <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/marianelamullerilustradora/" target=""><i
+                    class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <div class="footerMenu">
+            <ul>
+                <li><a href="../index.html">INICIO</a></li>
+                <li><a href="./sobreMi.html">SOBRE MI</a></li>
+                <li><a href="./portfolio.html">PORTFOLIO</a></li>
+                <li><a href=".cursos.html">CURSOS</a></li>
+                <li><a href="./contacto.html">CONTACTO</a></li>
+            </ul>
+        </div>
+    
+        <h6 class="copy">&copy; Marianela Muller</h6>
+    </footer>
+</body>
+
+</html>
